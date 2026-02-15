@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Амир Темур - Великий Полководец</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0a0a0a;
+            color: #e5e5e5;
+            overflow-x: hidden;
+        }
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+        .slide {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 2rem;
+            border-bottom: 1px solid #333;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+        }
+        .nav-dot {
+            width: 12px;
+            height: 12px;
+            background: #444;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .nav-dot.active {
+            background: #d4af37;
+            transform: scale(1.3);
+        }
+        .bg-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.3;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigatsiya Nuqtalari -->
+    <div class="fixed right-5 top-1/2 transform -translate-y-1/2 z-50 flex flex-col gap-4">
+        <div class="nav-dot active" onclick="scrollToSlide(0)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(1)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(2)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(3)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(4)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(5)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(6)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(7)"></div>
+    </div>
+
+    <!-- 1-SLAYD: KIRISH -->
+    <section class="slide overflow-hidden">
+        <img src="" class="bg-image" alt="Samarkand">
+        <div class="text-center animate__animated animate__fadeInDown">
+            <h1 class="text-6xl md:text-8xl font-bold text-yellow-500 mb-4">Амир Темур</h1>
+            <p class="text-2xl italic text-gray-300">"Сила в Справедливости"</p>
+            <div class="mt-10 h-1 w-32 bg-yellow-600 mx-auto"></div>
+            <p class="mt-6 max-w-2xl text-lg text-gray-400">Великий полководец, основатель империи Тимуридов, изменивший ход мировой истории.</p>
+        </div>
+    </section>
+
+    <!-- 2-SLAYD: TUG'ILISH VA YOSHLIK -->
+    <section class="slide">
+        <img src="" class="bg-image" alt="History">
+        <div class="glass-card p-10 max-w-4xl grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h2 class="text-4xl text-yellow-400 mb-6">Рождение и Юность</h2>
+                <p class="text-gray-200 leading-relaxed mb-4">
+                    Темур родился 9 апреля 1336 года в селе Ходжа-Ильгар (ныне Шахрисабз). Его отцом был эмир Тарагай из тюркского племени Барлас.
+                </p>
+                <p class="text-gray-300">
+                    С юных лет он проявил недюжинные лидерские качества, обучаясь военному искусству, философии и изучая Коран. В возрасте 25 лет он уже командовал крупным отрядом всадников.
+                </p>
+            </div>
+            <div class="rounded-lg overflow-hidden border-2 border-yellow-700 shadow-2xl">
+                <img src="https://novotours.uz/wp-content/uploads/2017/04/Amir-Temur.jpg" alt="Amir Temur Monument">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-SLAYD: HOKIMIYATGA KELISH -->
+    <section class="slide bg-gray-900">
+        <div class="max-w-5xl w-full">
+            <h2 class="text-4xl text-center text-yellow-400 mb-12">Восхождение к власти</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 bg-white/5 rounded-xl border border-yellow-900/30 hover:bg-yellow-900/20 transition">
+                    <h3 class="text-xl font-bold text-yellow-500 mb-2">1370 год</h3>
+                    <p class="text-sm">Официальное провозглашение Темура Верховным эмиром Турана в Балхе.</p>
+                </div>
+                <div class="p-6 bg-white/5 rounded-xl border border-yellow-900/30 hover:bg-yellow-900/20 transition">
+                    <h3 class="text-xl font-bold text-yellow-500 mb-2">Объединение</h3>
+                    <p class="text-sm">За короткий срок он объединил разрозненные провинции Мавераннахра в единое мощное государство.</p>
+                </div>
+                <div class="p-6 bg-white/5 rounded-xl border border-yellow-900/30 hover:bg-yellow-900/20 transition">
+                    <h3 class="text-xl font-bold text-yellow-500 mb-2">Столица</h3>
+                    <p class="text-sm">Самарканд стал столицей империи, превратившись в культурный и научный центр мира.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4-SLAYD: HARBIY YURISHLAR -->
+    <section class="slide">
+        <img src="https://api.society.uz/media/news/bc27141fb9512ff4c4f616896a6c1e5ec2ef68f1.webp" class="bg-image opacity-20" alt="Map">
+        <div class="glass-card p-10 max-w-5xl">
+            <h2 class="text-4xl text-yellow-400 mb-6 text-center">Великие Завоевания</h2>
+            <div class="flex flex-col md:flex-row gap-8">
+                <div class="flex-1 space-y-4">
+                    <p class="border-l-4 border-yellow-600 pl-4 py-2"><b>Победа над Тохтамышем:</b> Полный разгром Золотой Орды, что спасло многие народы от ига.</p>
+                    <p class="border-l-4 border-yellow-600 pl-4 py-2"><b>Индийский поход:</b> Взятие Дели и привоз несметных богатств для украшения Самарканда.</p>
+                    <p class="border-l-4 border-yellow-600 pl-4 py-2"><b>Битва при Анкаре:</b> Разгром османского султана Баязида I в 1402 году.</p>
+                </div>
+                <div class="flex-1">
+                    <p class="text-gray-300">Армия Темура была самой передовой для своего времени. Она отличалась жесткой дисциплиной, четкой иерархией и инновационной тактикой боя. Его империя простиралась от Индии до Средиземного моря.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5-SLAYD: MADANIYAT VA ME'MORCHILIK -->
+    <section class="slide bg-black">
+        <div class="grid md:grid-cols-2 h-full w-full">
+            <div class="flex flex-col justify-center p-10">
+                <h2 class="text-5xl text-yellow-500 mb-8">Ренессанс Темуридов</h2>
+                <p class="text-xl text-gray-300 leading-relaxed">
+                    Амир Темур верил, что сила государства — в его культуре и науке. Он собрал лучших архитекторов, ученых и поэтов в Самарканде.
+                </p>
+                <ul class="mt-6 space-y-3 text-yellow-200">
+                    <li>✦ Мечеть Биби-Ханым</li>
+                    <li>✦ Мавзолей Гур-Эмир</li>
+                    <li>✦ Ансамбль Шахи-Зинда</li>
+                    <li>✦ Дворец Ак-Сарай в Шахрисабзе</li>
+                </ul>
+            </div>
+            <div class="relative group overflow-hidden">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrPabdHTl-e0TyCKDs-Xu4LPDyJG194594uA&s" class="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-110" alt="Registan">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                <p class="absolute bottom-10 left-10 text-2xl font-bold">Самарканд — Жемчужина Востока</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6-SLAYD: TUZUKLAR -->
+    <section class="slide">
+        <div class="glass-card p-12 max-w-4xl border-2 border-yellow-600/50">
+            <h2 class="text-4xl text-center text-yellow-400 mb-8">"Уложения Темура"</h2>
+            <div class="italic text-2xl text-center text-gray-200 mb-8">
+                "Один предприимчивый, мужественный, волевой и решительный человек предпочтительнее тысячи нерешительных."
+            </div>
+            <p class="text-gray-400 text-center leading-relaxed">
+                Это уникальный свод законов, описывающий принципы управления государством, армией и обществом. 
+                Темур подчеркивал, что царь должен служить народу и всегда придерживаться справедливости в суде.
+            </p>
+        </div>
+    </section>
+
+    <!-- 7-SLAYD: TEMUR VA DUNYO -->
+    <section class="slide bg-stone-900">
+        <div class="max-w-6xl w-full">
+            <h2 class="text-4xl text-yellow-500 text-center mb-10">Темур и Мировая Дипломатия</h2>
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <img src="https://topstartour.com/wp-content/uploads/2019/09/%D0%9F%D1%83%D1%82%D0%B8-%D0%A2%D0%B0%D0%BC%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B0-1200x750.jpeg" class="rounded-2xl shadow-2xl" alt="Diplomacy">
+                <div class="space-y-4">
+                    <p class="text-lg">Амир Темур вел активную переписку с правителями Франции, Англии и Кастилии.</p>
+                    <p class="text-gray-400">Король Франции Карл VI и король Кастилии Генрих III видели в нем союзника в борьбе с османской угрозой. Благодаря Темуру, торговые пути Великого Шелкового пути получили небывалую безопасность и развитие.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8-SLAYD: XULOSA -->
+    <section class="slide">
+        <img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" class="bg-image" alt="End">
+        <div class="text-center z-10">
+            <h2 class="text-5xl font-bold text-yellow-400 mb-6">Бессмертное Наследие</h2>
+            <p class="max-w-3xl mx-auto text-xl text-gray-200 mb-10 px-4">
+                Амир Темур ушел из жизни в 1405 году, но его дух живет в архитектуре Самарканда, в истории Узбекистана и в сердцах миллионов людей. Он оставил после себя мощную державу, которая стала колыбелью Восточного Ренессанса.
+            </p>
+            <button onclick="scrollToSlide(0)" class="px-8 py-3 bg-yellow-600 hover:bg-yellow-500 text-black font-bold rounded-full transition transform hover:scale-105">
+                Начать сначала
+            </button>
+        </div>
+        <footer class="absolute bottom-5 text-gray-500 text-sm">
+            Mubina prizintatsya
+        </footer>
+    </section>
+
+    <script>
+        // Slaydlarni boshqarish funksiyasi
+        function scrollToSlide(index) {
+            const slides = document.querySelectorAll('.slide');
+            slides[index].scrollIntoView({ behavior: 'smooth' });
+            
+            // Nuqtalarni yangilash
+            document.querySelectorAll('.nav-dot').forEach((dot, i) => {
+                if (i === index) dot.classList.add('active');
+                else dot.classList.remove('active');
+            });
+        }
+
+        // Skrol qilinganda nuqtalarni avtomatik o'zgartirish
+        window.addEventListener('scroll', () => {
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.nav-dot');
+            let current = 0;
+
+            slides.forEach((slide, index) => {
+                const slideTop = slide.offsetTop;
+                if (pageYOffset >= slideTop - 200) {
+                    current = index;
+                }
+            });
+
+            dots.forEach((dot, i) => {
+                if (i === current) dot.classList.add('active');
+                else dot.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
